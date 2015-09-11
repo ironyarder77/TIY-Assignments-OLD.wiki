@@ -1,6 +1,6 @@
 DEFINE:
 DOM-Document Object Model
-view mode switch
+view mode switch-this the action taking place when an html element is changed to its "on" or "off" position.. the toggle between the two.
 
 Responsive Multi-Column Form
 
