@@ -1,18 +1,18 @@
 HTML ELEMENT FORMS DEFINED BY FUNCTION
 
-Form-defines an html form for user input
-input- defines an input control
-textarea- defines a multiline input control (text area)
-label-defines a label for an input element
-fieldset- groups related elements in a form
-legend-defines a caption for a fieldset element
-select-defines a drop-down list
-optogroup- defines a group of related options in a drop-down list
-option-defines an option in a drop down list
-button-defines a clickable button
-datalist a list of pre-defined options for input controls
-keygen-defines a key pair generator field (for forms)
-output -defines the outcome of a calculation 
+* Form-defines an html form for user input
+* input- defines an input control
+* textarea- defines a multiline input control (text area)
+* label-defines a label for an input element
+* fieldset- groups related elements in a form
+* legend-defines a caption for a fieldset element
+* select-defines a drop-down list
+* optogroup- defines a group of related options in a drop-down list
+* option-defines an option in a drop down list
+* button-defines a clickable button
+* datalist a list of pre-defined options for input controls
+* keygen-defines a key pair generator field (for forms)
+* output -defines the outcome of a calculation 
 
 
 **_Tag	Description_**
